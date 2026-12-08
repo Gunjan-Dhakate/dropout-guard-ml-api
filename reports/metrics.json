@@ -1,0 +1,157 @@
+{
+  "dataset_rows": 1600,
+  "at_risk_rate": 0.3706,
+  "winner_model": "logistic_regression",
+  "winner_metrics": {
+    "accuracy": 0.8,
+    "precision": 0.7037,
+    "recall": 0.7983,
+    "f1": 0.748,
+    "roc_auc": 0.8802,
+    "confusion_matrix": [
+      [
+        161,
+        40
+      ],
+      [
+        24,
+        95
+      ]
+    ]
+  },
+  "model_comparison": {
+    "logistic_regression": {
+      "accuracy": 0.8,
+      "precision": 0.7037,
+      "recall": 0.7983,
+      "f1": 0.748,
+      "roc_auc": 0.8802,
+      "confusion_matrix": [
+        [
+          161,
+          40
+        ],
+        [
+          24,
+          95
+        ]
+      ]
+    },
+    "random_forest": {
+      "accuracy": 0.8063,
+      "precision": 0.8065,
+      "recall": 0.6303,
+      "f1": 0.7075,
+      "roc_auc": 0.8755,
+      "confusion_matrix": [
+        [
+          183,
+          18
+        ],
+        [
+          44,
+          75
+        ]
+      ]
+    },
+    "gradient_boosting": {
+      "accuracy": 0.7937,
+      "precision": 0.7624,
+      "recall": 0.6471,
+      "f1": 0.7,
+      "roc_auc": 0.87,
+      "confusion_matrix": [
+        [
+          177,
+          24
+        ],
+        [
+          42,
+          77
+        ]
+      ]
+    },
+    "hist_gradient_boosting": {
+      "accuracy": 0.7844,
+      "precision": 0.7404,
+      "recall": 0.6471,
+      "f1": 0.6906,
+      "roc_auc": 0.8597,
+      "confusion_matrix": [
+        [
+          174,
+          27
+        ],
+        [
+          42,
+          77
+        ]
+      ]
+    },
+    "tuned_gradient_boosting": {
+      "accuracy": 0.8031,
+      "precision": 0.7745,
+      "recall": 0.6639,
+      "f1": 0.7149,
+      "roc_auc": 0.8764,
+      "confusion_matrix": [
+        [
+          178,
+          23
+        ],
+        [
+          40,
+          79
+        ]
+      ],
+      "best_params": {
+        "clf__learning_rate": 0.05,
+        "clf__max_depth": 2,
+        "clf__n_estimators": 120
+      },
+      "cv_best_roc_auc": 0.8595
+    }
+  },
+  "top_risk_drivers": [
+    {
+      "feature": "attendance_pct",
+      "importance_mean": 0.0781
+    },
+    {
+      "feature": "backlogs_count",
+      "importance_mean": 0.0372
+    },
+    {
+      "feature": "assignments_submitted",
+      "importance_mean": 0.0238
+    },
+    {
+      "feature": "midterm_pct",
+      "importance_mean": 0.0173
+    },
+    {
+      "feature": "engagement_index",
+      "importance_mean": 0.0078
+    },
+    {
+      "feature": "quiz_avg_pct",
+      "importance_mean": 0.0075
+    },
+    {
+      "feature": "late_submissions",
+      "importance_mean": 0.0049
+    },
+    {
+      "feature": "department",
+      "importance_mean": 0.0043
+    },
+    {
+      "feature": "commute_minutes",
+      "importance_mean": 0.0037
+    },
+    {
+      "feature": "scholarship_status",
+      "importance_mean": 0.0024
+    }
+  ]
+}
